@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 3D Auto-Modeler Assistant",
+  "description": "An AI-powered tool that analyzes 2D reference images and generates 3ds Max scripting code (MaxScript compatible with Max 9-2024) and modeling guides.",
+  "requestFramePermissions": []
+}
